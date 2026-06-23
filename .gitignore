@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# External clone (setup_env.sh)
+external/gaussian-splatting/
+
+# Generated COLMAP / training artifacts
+figure_A/distorted/
+figure_A/images/
+figure_A/sparse/
+figure_A/stereo/
+figure_A/input/*.jpg
+figure_A/input/*.JPG
+figure_A/run-colmap.bat
+figure_A/run-colmap.sh
+
+# Training outputs (regenerate with scripts/train.py)
+output/
+
+# Logs
+*.log
+logs/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Other large binaries
+*.ply
+*.ply.gz
